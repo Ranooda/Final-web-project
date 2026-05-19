@@ -48,6 +48,6 @@ and modern UI experience.
 
 ────────────────────────────
 
-![Smart Tracker UI](<img width="708" height="467" alt="Screenshot 2026-05-19 121032" src="https://github.com/user-attachments/assets/75409ec2-99bc-4fa8-99e2-ff7b2808cbfa" />
-)
+
+
 
