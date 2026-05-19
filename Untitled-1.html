@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Smart Assignment Tracker</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link
+  href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+  rel="stylesheet">
+
+  <!-- ICONS -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+
+  <div class="bg-circle one"></div>
+  <div class="bg-circle two"></div>
+
+  <!-- APP -->
+
+  <div class="app-container">
+
+    <!-- HEADER -->
+
+    <header>
+
+      <div class="header-top">
+
+        <div>
+
+          <h1>
+            Smart
+            <span>Tracker</span>
+          </h1>
+
+          <p id="currentDate"></p>
+
+        </div>
+
+        <!-- DARK MODE -->
+
+        <button id="themeToggle">
+
+          <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+      </div>
+
+      <!-- STATS -->
+
+      <div class="stats-container">
+
+        <div class="stat-box">
+
+          <h2 id="totalTasks">0</h2>
+
+          <p>Total</p>
+
+        </div>
+
+        <div class="stat-box">
+
+          <h2 id="completedTasks">0</h2>
+
+          <p>Completed</p>
+
+        </div>
+
+        <div class="stat-box">
+
+          <h2 id="pendingTasks">0</h2>
+
+          <p>Pending</p>
+
+        </div>
+
+      </div>
+
+      <!-- PROGRESS -->
+
+      <div class="progress-section">
+
+        <div class="progress-text">
+
+          <span>Progress</span>
+
+          <span id="progressPercent">0%</span>
+
+        </div>
+
+        <div class="progress-bar">
+
+          <div class="progress-fill"
+          id="progressFill"></div>
+
+        </div>
+
+      </div>
+
+    </header>
+
+    <!-- FORM -->
+
+    <section class="task-form">
+
+      <div class="inputs">
+
+        <input type="text"
+        id="title"
+        placeholder="اسم التاسك">
+
+        <input type="text"
+        id="subject"
+        placeholder="المادة">
+
+        <input type="date"
+        id="deadline">
+
+        <select id="priority">
+
+          <option value="🔥 High">
+            🔥 High
+          </option>
+
+          <option value="⚡ Medium">
+            ⚡ Medium
+          </option>
+
+          <option value="✅ Low">
+            ✅ Low
+          </option>
+
+        </select>
+
+      </div>
+
+      <button class="add-btn"
+      onclick="addTask()">
+
+        + Add Task
+
+      </button>
+
+    </section>
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+      <i class="fa-solid fa-magnifying-glass"></i>
+
+      <input type="text"
+      id="searchInput"
+      placeholder="ابحث عن التاسكات..."
+      onkeyup="displayTasks()">
+
+    </div>
+
+    <!-- FILTERS -->
+
+    <div class="filters">
+
+      <button onclick="setFilter('all')">
+        الكل
+      </button>
+
+      <button onclick="setFilter('completed')">
+        مكتمل
+      </button>
+
+      <button onclick="setFilter('pending')">
+        Pending
+      </button>
+
+      <button onclick="setFilter('late')">
+        متأخر
+      </button>
+
+    </div>
+
+    <!-- TASKS -->
+
+    <div id="tasks"
+    class="tasks-grid"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
